@@ -188,5 +188,3 @@ You can now enter the match details and generate a duration prediction.
 - Add prediction uncertainty or a possible duration range alongside the estimated duration.
 
 ---
-
-*This project was developed to explore how Machine Learning can be applied to sports analytics and badminton match-duration estimation.*
